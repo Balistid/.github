@@ -8,5 +8,5 @@
 
 | | What it is | Today |
 |---|---|---|
-| [**Balistid Blue**](https://github.com/Balistid/balistid-blue) | Open-source security for one Linux machine where AI agents work: it records what happens and is meant to show when an agent's actions do not match its report. | Pre-alpha: it does not protect a machine yet. Its detection rules are still measured in the lab. |
-| [**Balistid Lab**](https://github.com/Balistid/balistid-lab) | Measures what the sandboxes around AI coding agents stop, with a real agent or a script in a fresh VM per run; every verdict and count is recomputed from the committed data. | Public; results for srt, nono, landrun, Claude Code's and Codex CLI's sandboxes. |
+| [**Balistid Blue**](https://github.com/Balistid/balistid-blue) | Open-source security for one Linux machine where AI agents work. It records what happens and alerts when a decoy is read, in a shadow trial since 2026-12-02. | Pre-alpha. Attack detection is still measured in the lab. |
+| [**Balistid Lab**](https://github.com/Balistid/balistid-lab) | Measures what the sandboxes around AI coding agents actually stop. Every verdict and count can be re-checked from the repo. | Public; results for srt, nono, landrun, Claude Code's and Codex CLI's sandboxes. |
